@@ -29,7 +29,6 @@ export default function App() {
 
 function ContactList(){
   return (
-        {/* Selector de personas */}
         <div className="flex gap-2 mb-6">
             <button
               className="px-4 py-2 rounded-md border border-gray-300 bg-gray-50 hover:bg-gray-100 text-sm text-gray-900 font-normal transition-colors"
@@ -44,7 +43,7 @@ function ContactList(){
 function EditContacts(){
 
   return (
-        {/* Formulario */}
+        <>
         <div className="space-y-4">
           <div className="flex items-center gap-3">
             <label className="w-16 text-left text-gray-900 text-sm flex-shrink-0">
@@ -80,5 +79,6 @@ function EditContacts(){
             Reset
           </button>
         </div>
+        </>
   )
 }
