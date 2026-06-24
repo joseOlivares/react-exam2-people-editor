@@ -56,7 +56,7 @@ function ContactList({peopleList, onSelectPeople}){
   )
 }
 
-function EditContacts({contact,onSave, onReset}){
+function EditContacts({contact,onSave}){
 
 
   const [name, setName]=useState(contact.name)
